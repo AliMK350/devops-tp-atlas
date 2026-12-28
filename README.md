@@ -58,3 +58,15 @@ pip install pre-commit
 pre-commit install
 pre-commit run --all-files
 ```
+## Commandes Docker
+
+```bash
+# Construire et lancer l'application avec Prometheus
+docker compose up --build -d
+docker compose ps
+docker compose down
+
+# Lancer l'image publiée
+docker pull ghcr.io/alimk350/devops-tp-atlas:latest
+docker run --rm -p 5000:5000 ghcr.io/alimk350/devops-tp-atlas:latest
+```
