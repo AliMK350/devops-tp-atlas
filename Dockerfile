@@ -8,6 +8,7 @@ WORKDIR /app
 RUN useradd --create-home appuser
 COPY --from=builder /install /usr/local
 COPY app.py .
+RUN pip uninstall -y setuptools wheel
 USER appuser
 EXPOSE 5000
 HEALTHCHECK CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"
