@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 .coverage
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
